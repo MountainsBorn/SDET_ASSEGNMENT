@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SDET Assignment Test Suite" verbose="2" thread-count="1">
+    
+    <!-- Listeners for test reporting -->
+    <listeners>
+        <listener class-name="com.sdet.selenium.listeners.TestListener"/>
+    </listeners>
+    
+    <!-- Test for Firefox - Logo Verification -->
+    <test name="MakeMyTrip Firefox Logo Test">
+        <classes>
+            <class name="com.sdet.selenium.tests.MakeMyTripFirefoxTest">
+                <methods>
+                    <include name="testMakeMyTripLogoPresence"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <!-- Test for Chrome - Flight Form Interaction -->
+    <test name="MakeMyTrip Chrome Flight Form Test">
+        <classes>
+            <class name="com.sdet.selenium.tests.MakeMyTripChromeTest">
+                <methods>
+                    <include name="testFlightBookingFormInteraction"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite>
